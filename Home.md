@@ -2,11 +2,9 @@ Welcome to the WebGis wiki!
 
 Важная информация
 
-http://www.microsoftvirtualacademy.com/training-courses/software-development-process-with-visual-studio-2013-tfs-2013-rus
-
 Цель проекта: Создать приложение помогающее осуществлять поиск оптимального маршрута между заданными пользователем пунктами.
 
-Доступно здесь: http://webgis.azurewebsites.net/
+Доступно здесь: http://webgis2017.azurewebsites.net/
 
 Функции:
 * Поиск, геокодирование.
