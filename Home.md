@@ -11,7 +11,8 @@ Welcome to the WebGis wiki!
 Документация API: [здесь](https://swaggerhub.com/apis/IspuGis/WebGisApi1/1.0.0)
 
 База данных:
-![bd](https://lh4.googleusercontent.com/Dq2U3ZMv5HyQq8EtZN35wgO9fD_xzAsY05Psn6WcQ--MLoRqmH_Ys0x9U6wzInCygHYiy-Oi5PDOKEs=w1920-h950)
+
+![bd](https://image.ibb.co/e9Pn15/gisBd.jpg)
 
 
 
