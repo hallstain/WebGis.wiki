@@ -12,7 +12,7 @@ Welcome to the WebGis wiki!
 
 База данных:
 
-![bd](https://image.ibb.co/e9Pn15/gisBd.jpg)
+![bd](https://github.com/KonstantinKurganov/WebGis/blob/master/gisBd.jpg?raw=true)
 
 
 
